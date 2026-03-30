@@ -13,9 +13,13 @@ class FrameElementList
      */
     public function __construct(string $frameElementList){
         $this->frameElements = [];
-        $items = preg_split( "#", $frameElementList);
-        foreach ($items as $item) {
-            $this->frameElements[] = new FrameElement($item);
+        if (str_contains($frameElementList, "#")){
+            $items = preg_split( "#", $frameElementList);
+            foreach ($items as $item) {
+                $this->frameElements[] = new FrameElement($item);
+            }
+        } else {
+            $this->frameElements[] = new FrameElement($frameElementList);
         }
     }
 
