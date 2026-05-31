@@ -20,7 +20,7 @@ Simple Web Interface
 For Developers
 ============
 
-You can also see [Java](https://github.com/starlangsoftware/TurkishFrameNet), [Python](https://github.com/starlangsoftware/TurkishFrameNet-Py), [Cython](https://github.com/starlangsoftware/TurkishFrameNet-Cy), [Js](https://github.com/starlangsoftware/TurkishFrameNet-Js), [C#](https://github.com/starlangsoftware/TurkishFrameNet-CS), [Swift](https://github.com/starlangsoftware/TurkishFrameNet-Swift), or [C++](https://github.com/starlangsoftware/TurkishFrameNet-CPP) repository.
+You can also see [Java](https://github.com/starlangsoftware/TurkishFrameNet), [Python](https://github.com/starlangsoftware/TurkishFrameNet-Py), [Cython](https://github.com/starlangsoftware/TurkishFrameNet-Cy), [Js](https://github.com/starlangsoftware/TurkishFrameNet-Js), [C#](https://github.com/starlangsoftware/TurkishFrameNet-CS), [Swift](https://github.com/starlangsoftware/TurkishFrameNet-Swift), [C](https://github.com/starlangsoftware/TurkishFrameNet-C), or [C++](https://github.com/starlangsoftware/TurkishFrameNet-CPP) repository.
 
 ## Requirements
 
