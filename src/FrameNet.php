@@ -30,7 +30,11 @@ class FrameNet
             $frameElements = $lexicalUnits->getNextSibling();
             $frameElement = $frameElements->getFirstChild();
             while ($frameElement != null) {
-                $currentFrame->addFrameElement($frameElement->getPcData());
+                if ($frameElement->getAttributeValue("definition") != null){
+                    $currentFrame->addFrameElement($frameElement->getPcData(), $frameElement->getAttributeValue("definition"));
+                } else {
+                    $currentFrame->addFrameElement($frameElement->getPcData(), "");
+                }
                 $frameElement = $frameElement->getNextSibling();
             }
             $this->frames[] = $currentFrame;

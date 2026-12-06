@@ -8,6 +8,8 @@ class Frame
     private array $lexicalUnits;
     private array $frameElements;
 
+    private array $frameElementDefinitions;
+
     /**
      * Constructor of {@link Frame} class which takes inputStream as input and reads the frame
      *
@@ -18,6 +20,7 @@ class Frame
         $this->name = $name;
         $this->lexicalUnits = [];
         $this->frameElements = [];
+        $this->frameElementDefinitions = [];
     }
 
     /**
@@ -32,10 +35,12 @@ class Frame
     /**
      * Adds a new frame element to the current frame
      * @param string $frameElement Frame element to be added
+     * @param string $frameElementDefinition Definition of the frame element to be added
      */
-    public function addFrameElement(string $frameElement)
+    public function addFrameElement(string $frameElement, string $frameElementDefinition)
     {
         $this->frameElements[] = $frameElement;
+        $this->frameElementDefinitions[] = $frameElementDefinition;
     }
 
     /**
@@ -66,6 +71,16 @@ class Frame
     public function getFrameElement(int $index): string
     {
         return $this->frameElements[$index];
+    }
+
+    /**
+     * Accessor for a given index in the frameElementDefinitions array.
+     * @param int $index Index of the frame element
+     * @return string The frame element definition at position index in the frameElementDefinitions array
+     */
+    public function getFrameElementDefinition(int $index): string
+    {
+        return $this->frameElementDefinitions[$index];
     }
 
     /**
